@@ -10,7 +10,7 @@ A curated list of the awesome [Dirtywave M8](https://dirtywave.com/products/m8-t
 - [Headless Setup Guide](https://github.com/Dirtywave/M8Docs/blob/main/docs/M8HeadlessSetup.md)
 - [Open M8 Tips, Tricks, and Findings](https://docs.google.com/document/d/1IpUeR2s9TpkwH9w2lfqfLLkUxLvXcQWipDR046DzOYk/edit#)
 - [Printable Shortcut Guide](https://github.com/LaurentVitalis/M8Guide)
-- [The M8 Companion](https://cs.uwaterloo.ca/~plragde/flaneries/TM8C/index.html)
+- [The M8 Companion](https://cs.uwaterloo.ca/~plragde/flane/TM8C/index.html) ([community-compiled PDF, v8.15](https://drive.google.com/file/d/1NqMgjAjgBwA8cYJFdogrYz7nHG5-_klV/view))
 
 ## Headless clients
 - [M8WebDisplay](https://m8.run) - M8 Headless client for Web
@@ -54,6 +54,7 @@ A curated list of the awesome [Dirtywave M8](https://dirtywave.com/products/m8-t
 - [midi-tools](https://github.com/RowdyVoyeur/midi-tools) - MIDI tools for use with M8C on Raspberry Pi (CC/note conversion, audio routing, volume control)
 - [m8-js](https://github.com/whitlockjc/m8-js) - Read and write M8 files
 - [midi-m8](https://github.com/AlexCharlton/midi-m8) - Convert M8 song files into MIDI files
+- [m8convert](https://fushugaku.github.io/m8convert/) - Convert MOD, HVL, S3M, and XM modules into editable M8 bundles. The conversion report lists unsupported effects and approximations.
 - [m8-files](https://github.com/AlexCharlton/m8-files) - Read and write M8 files in Rust
 - [ChordMate](https://www.impbox.net/chordmate) - Convert chords into hex
 - [Theme Editor](https://d28vpsbeh0wh2.cloudfront.net)
@@ -75,8 +76,8 @@ A curated list of the awesome [Dirtywave M8](https://dirtywave.com/products/m8-t
 
 ## Made with M8
 - [「 Aquila 」- Azuria Sky](https://azuria-sky.bandcamp.com/album/aquila)
-- [Rituals - Jeremy Blake](https://soundvision.bandcamp.com/album/rituals) (includes source files)
-- [Heartsing - Jeremy Blake](https://soundvision.bandcamp.com/album/heartsing) (includes source files)
+- [Rituals - Jeremy Blake](https://redmeansrecording.bandcamp.com/album/rituals) (includes source files)
+- [Heartsing - Jeremy Blake](https://redmeansrecording.bandcamp.com/album/heartsing) (includes source files)
 - [In, Vulnerable - Calavera](https://calaveralovesyou.bandcamp.com/album/in-vulnerable)
 - [seven weeks - laamaa](https://laamaa.bandcamp.com/album/seven-weeks) (includes source files)
 - [m8 - laamaa](https://laamaa.bandcamp.com/album/m8) (includes source files)
